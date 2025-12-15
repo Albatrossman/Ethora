@@ -1,0 +1,3 @@
+package com.ethora.dashboard
+
+sealed interface ManageCryptoScreenEvent
